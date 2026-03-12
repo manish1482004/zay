@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABOUT-PAGE</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<style>
+.about-section {
+  background-color:#5fb36e; /* Green background */
+  color: white;
+  padding: 100px 0;
+}
+
+.about-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 0 50px;
+}
+.about-text {
+  flex: 1;
+}
+.about-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+.about-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 600px;
+}
+.about-image {
+  flex: 1;
+  text-align: right;
+ 
+}
+.about-image img {
+  width: 90%;
+  max-width: 500px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image {
+    text-align: center;
+  }
+
+  .about-image img {
+    width: 80%;
+  }
+}
+
+</style>
+
+</body>
+
+<!-- Top Bar -->
+<div class="top-bar ">
+    <div class="top-left container-contol">
+        <span><i class="fa-solid fa-envelope"></i> info@company.com</span>
+        <span><i class="fa-solid fa-phone"></i> 010-020-0340</span>
+    </div>
+    <div class="top-right container-contol">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+</div>
+
+<!-- Main Header -->
+<header class="main-header container-contol">
+    <div class="logo">Zay</div>
+    <nav class="nav">
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./shop.html">Shop</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="icons">
+        <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <div class="cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge">7</span>
+        </div>
+        <div class="user">
+            <i class="fa-solid fa-user"></i>
+            <span class="badge">+99</span>
+        </div>
+    </div>
+    <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+</header>
+
+<script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav ul');
+    toggle.addEventListener('click', () => nav.classList.toggle('show'));
+</script>
+
+<!-- ABOUT-START  -->
+
+<section class="about-section">
+    <div class="about-content">
+        <div class="about-text">
+            <h1>About Us</h1>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
+            </p>
+        </div>
+        <div class="about-image">
+            <img src="./images/about-hero.svg"
+                alt="About illustration">
+        </div>
+    </div>
+</section>
+
+<!-- footer for about -->
+
+<div class="footer">
+  <div class="footer-container">
+    <div class="footer-col company-info">
+      <h2 class="logo">Zay Shop</h2>
+      <ul class="contact-info">
+        <li><i class="fa-solid fa-location-dot"></i> 123 Consectetur at ligula 10660</li>
+        <li><i class="fa-solid fa-phone"></i> 010-020-0340</li>
+        <li><i class="fa-solid fa-envelope"></i> info@company.com</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Products</h3>
+      <ul>
+        <li><a href="#">Luxury</a></li>
+        <li><a href="#">Sport Wear</a></li>
+        <li><a href="#">Men's Shoes</a></li>
+        <li><a href="#">Women's Shoes</a></li>
+        <li><a href="#">Popular Dress</a></li>
+        <li><a href="#">Gym Accessories</a></li>
+        <li><a href="#">Sport Shoes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Further Info</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Shop Locations</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <div class="subscribe-box">
+      <input type="email" placeholder="Email address">
+      <button>Subscribe</button>
+    </div>
+  </div>
+</div>
+
+</body>
+
+</html>
+
